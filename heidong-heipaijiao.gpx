@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="OpenClaw crb-route"
+  xmlns="http://www.topografix.com/GPX/1/1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>惠东黑排角骑行路线</name>
+    <desc>11个站点，直线连接waypoint生成 GPX</desc>
+  </metadata>
+  <wpt lat="22.809759" lon="114.808745">
+    <ele>15</ele>
+    <name>海角灯塔</name>
+    <desc>站点 0</desc>
+  </wpt>
+  <wpt lat="22.77" lon="114.808">
+    <ele>3</ele>
+    <name>湿地公园</name>
+    <desc>站点 1</desc>
+  </wpt>
+  <wpt lat="22.685888" lon="114.757481">
+    <ele>5</ele>
+    <name>巽寮湾风景区</name>
+    <desc>站点 2</desc>
+  </wpt>
+  <wpt lat="22.588555" lon="114.756962">
+    <ele>3</ele>
+    <name>碧甲湾赶海公园</name>
+    <desc>站点 3</desc>
+  </wpt>
+  <wpt lat="22.602305" lon="114.872458">
+    <ele>3</ele>
+    <name>双月湾</name>
+    <desc>站点 4</desc>
+  </wpt>
+  <wpt lat="22.572312" lon="114.89385">
+    <ele>2</ele>
+    <name>情人堤</name>
+    <desc>站点 5</desc>
+  </wpt>
+  <wpt lat="22.557592" lon="114.897165">
+    <ele>80</ele>
+    <name>大星山观景台</name>
+    <desc>站点 6</desc>
+  </wpt>
+  <wpt lat="22.628916" lon="114.923644">
+    <ele>5</ele>
+    <name>情人岛</name>
+    <desc>站点 7</desc>
+  </wpt>
+  <wpt lat="22.666128" lon="114.957905">
+    <ele>10</ele>
+    <name>黑排角</name>
+    <desc>站点 8</desc>
+  </wpt>
+  <wpt lat="22.68" lon="114.95">
+    <ele>15</ele>
+    <name>黑牌脚</name>
+    <desc>站点 9</desc>
+  </wpt>
+  <wpt lat="22.679964" lon="114.972402">
+    <ele>8</ele>
+    <name>湾仔村</name>
+    <desc>站点 10</desc>
+  </wpt>
+  <trk>
+    <name>惠东黑排角骑行路线</name>
+    <trkseg>
+      <trkpt lat="22.809759" lon="114.808745">
+        <ele>15</ele>
+      </trkpt>
+      <trkpt lat="22.77" lon="114.808">
+        <ele>3</ele>
+      </trkpt>
+      <trkpt lat="22.685888" lon="114.757481">
+        <ele>5</ele>
+      </trkpt>
+      <trkpt lat="22.588555" lon="114.756962">
+        <ele>3</ele>
+      </trkpt>
+      <trkpt lat="22.602305" lon="114.872458">
+        <ele>3</ele>
+      </trkpt>
+      <trkpt lat="22.572312" lon="114.89385">
+        <ele>2</ele>
+      </trkpt>
+      <trkpt lat="22.557592" lon="114.897165">
+        <ele>80</ele>
+      </trkpt>
+      <trkpt lat="22.628916" lon="114.923644">
+        <ele>5</ele>
+      </trkpt>
+      <trkpt lat="22.666128" lon="114.957905">
+        <ele>10</ele>
+      </trkpt>
+      <trkpt lat="22.68" lon="114.95">
+        <ele>15</ele>
+      </trkpt>
+      <trkpt lat="22.679964" lon="114.972402">
+        <ele>8</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
